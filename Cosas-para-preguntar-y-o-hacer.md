@@ -9,3 +9,5 @@
 5. No se refresca el boton de "Habilitado" cuando habilito un lugar y despues trato de seleccionar a otro
 
 6. En el administrador de lugares o servicios, en la parte derecha aparece nombre, es un menu desplegable??
+
+7. En la UI, tengo que probar si funcionan los bindeos de calificaciones y rating promedio
