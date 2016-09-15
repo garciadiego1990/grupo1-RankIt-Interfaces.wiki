@@ -4,6 +4,8 @@
 
 3. Falta el Agregar la funcionalidad del botón "Nuevo" en servicios y lugares (no se que hay que hacer)
 
-4. En las solapas de Administración de Lugares y Administración de servicios, el botón al final en esos casos es "Revisar publicaciones" o "Revisar calificaciones"
+4. En las solapas de Administración de Lugares y Administración de servicios, el botón al final en esos casos es "Revisar publicaciones" o "Revisar calificaciones", que es lo que hay que hacer con eso???
 
 5. No se refresca el boton de "Habilitado" cuando habilito un lugar y despues trato de seleccionar a otro
+
+6. En el administrador de lugares o servicios, en la parte derecha aparece nombre, es un menu desplegable??
